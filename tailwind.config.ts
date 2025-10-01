@@ -63,25 +63,31 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// Custom colors for Pulse Robot
-				pulse: {
-					"50": "#fff7ed",
-					"100": "#ffedd5",
-					"200": "#fed7aa",
-					"300": "#fdba74",
-					"400": "#fb923c",
-					"500": "#f97316", // Primary orange
-					"600": "#ea580c",
-					"700": "#c2410c",
-					"800": "#9a3412",
-					"900": "#7c2d12",
-					"950": "#431407",
+				// Custom colors for German Restaurant
+				restaurant: {
+					"50": "#fef8f3",
+					"100": "#fceee3",
+					"200": "#f9dcc6",
+					"300": "#f4c09e",
+					"400": "#ed9a6a",
+					"500": "#c74525", // Deep warm red-brown
+					"600": "#b13820",
+					"700": "#932d1b",
+					"800": "#7a251a",
+					"900": "#651f17",
+					"950": "#4a130e",
 				},
-				dark: {
-					"900": "#121212", // Almost black
-					"800": "#1e1e1e",
-					"700": "#2d2d2d",
-					"600": "#3d3d3d",
+				gold: {
+					"50": "#fefcf3",
+					"100": "#fef7e0",
+					"200": "#fdecc1",
+					"300": "#fbd88a",
+					"400": "#f7bd4e",
+					"500": "#d4a24a", // Warm gold
+					"600": "#b8852e",
+					"700": "#9a6b25",
+					"800": "#7d5520",
+					"900": "#68461b",
 				},
 			},
 			borderRadius: {
@@ -137,9 +143,9 @@ export default {
 				'float': 'float 6s ease-in-out infinite'
 			},
 			backgroundImage: {
-				'hero-gradient': 'linear-gradient(90deg, hsla(24, 100%, 83%, 1) 0%, hsla(341, 91%, 68%, 1) 100%)',
-				'hero-gradient-2': 'linear-gradient(90deg, hsla(39, 100%, 77%, 1) 0%, hsla(22, 90%, 57%, 1) 100%)',
-				'pulse-gradient': 'linear-gradient(180deg, rgba(249,115,22,0.8) 0%, rgba(249,115,22,0) 100%)',
+				'hero-gradient': 'linear-gradient(135deg, hsla(12, 76%, 45%, 1) 0%, hsla(35, 80%, 55%, 1) 100%)',
+				'warm-gradient': 'linear-gradient(180deg, hsla(40, 30%, 92%, 1) 0%, hsla(40, 20%, 97%, 1) 100%)',
+				'restaurant-gradient': 'linear-gradient(180deg, rgba(199, 69, 37, 0.1) 0%, rgba(199, 69, 37, 0) 100%)',
 			},
 			fontFamily: {
 				'sans': ['Inter', 'sans-serif'],
