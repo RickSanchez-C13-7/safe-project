@@ -150,15 +150,15 @@ export default {
 				'glass-gradient': 'linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.6))',
 			},
 			fontFamily: {
-				// Luxury Typography System
-				'display': ['Cormorant Garamond', 'Playfair Display', 'serif'],
-				'body': ['Lora', 'Georgia', 'serif'],
-				'accent': ['Cinzel', 'Cormorant Garamond', 'serif'],
-				'ui': ['Tenor Sans', 'sans-serif'],
-				'script': ['Tangerine', 'cursive'],
-				'sans': ['Tenor Sans', 'Inter', 'sans-serif'],
-				'serif': ['Lora', 'Georgia', 'serif'],
-				'brockmann': ['Brockmann', 'Cormorant Garamond', 'serif'],
+				// Apple San Francisco System Font
+				'display': ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', 'system-ui', 'sans-serif'],
+				'body': ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', 'system-ui', 'sans-serif'],
+				'accent': ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', 'system-ui', 'sans-serif'],
+				'ui': ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', 'system-ui', 'sans-serif'],
+				'script': ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', 'system-ui', 'sans-serif'],
+				'sans': ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', 'system-ui', 'sans-serif'],
+				'serif': ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', 'system-ui', 'sans-serif'],
+				'brockmann': ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', 'system-ui', 'sans-serif'],
 			},
 			boxShadow: {
 				'elegant': '0 4px 20px rgba(0, 0, 0, 0.08)',
