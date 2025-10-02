@@ -17,7 +17,7 @@ const TrustBadges = () => {
     },
     {
       icon: <Trophy className="w-8 h-8" />,
-      title: "Best of München",
+      title: "Best of Braunschweig",
       description: "3 Jahre in Folge",
       color: "from-primary to-accent"
     },

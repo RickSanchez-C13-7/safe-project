@@ -166,7 +166,7 @@ Implemented a **sophisticated 5-font luxury typography system** designed specifi
 ### **Example 4: Testimonial**
 ```tsx
 <blockquote className="luxury-body-lg text-foreground italic mb-6">
-  "Das beste Schnitzel außerhalb Münchens! Die Atmosphäre ist 
+  "Das beste Schnitzel außerhalb Braunschweigs! Die Atmosphäre ist 
   so warm und einladend."
 </blockquote>
 <cite className="luxury-accent text-primary not-italic">
@@ -178,7 +178,7 @@ Implemented a **sophisticated 5-font luxury typography system** designed specifi
 ```tsx
 <p className="luxury-body drop-cap text-muted-foreground">
   Seit über 40 Jahren servieren wir authentische deutsche Küche 
-  in München. Unsere Rezepte wurden über Generationen weitergegeben 
+  in Braunschweig. Unsere Rezepte wurden über Generationen weitergegeben 
   und mit Liebe zum Detail perfektioniert.
 </p>
 ```

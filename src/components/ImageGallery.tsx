@@ -58,9 +58,9 @@ const ImageGallery = () => {
   };
 
   return (
-    <section className="py-16 bg-background" id="gallery">
+    <section className="py-16 bg-gradient-to-br from-background via-secondary/30 to-background" id="gallery">
       <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
-        <div className="text-center mb-12">
+        <div className="text-center mb-12 glass-card-enhanced layered-card p-8">
           <div className="restaurant-chip mx-auto mb-4">
             <span>Galerie</span>
           </div>
@@ -73,16 +73,16 @@ const ImageGallery = () => {
         </div>
 
         {/* Category Filter */}
-        <div className="flex flex-wrap justify-center gap-3 mb-12">
+        <div className="flex flex-wrap justify-center gap-3 mb-12 glass-card-enhanced layered-card p-4 sm:p-6">
           {categories.map((cat) => (
             <button
               key={cat.id}
               onClick={() => setActiveCategory(cat.id)}
               className={`
-                px-6 py-3 rounded-full font-medium text-sm transition-all duration-300
+                px-6 py-3 rounded-full font-medium text-sm transition-all duration-300 backdrop-blur-sm border border-white/20 shadow-sm
                 ${activeCategory === cat.id
                   ? 'bg-primary text-white shadow-glow scale-105'
-                  : 'bg-white text-muted-foreground hover:bg-secondary hover:text-primary shadow-md'
+                  : 'bg-white/70 text-muted-foreground hover:bg-secondary/70 hover:text-primary shadow-md'
                 }
               `}
             >
@@ -97,7 +97,7 @@ const ImageGallery = () => {
           {filteredImages.map((image, index) => (
             <div
               key={index}
-              className="group relative aspect-square rounded-2xl overflow-hidden cursor-pointer shadow-elegant hover:shadow-dramatic transition-all duration-500 opacity-0 reveal-scale"
+              className="group relative aspect-square rounded-2xl overflow-hidden cursor-pointer shadow-elegant hover:shadow-dramatic transition-all duration-500 opacity-0 reveal-scale glass-card-enhanced layered-card"
               style={{ animationDelay: `${index * 0.1}s` }}
               onClick={() => openLightbox(index)}
             >

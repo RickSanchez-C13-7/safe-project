@@ -32,7 +32,7 @@ const MenuCard: React.FC<MenuCardProps> = ({
 
   return (
     <div 
-      className="relative h-96 perspective-1000 cursor-pointer group"
+      className="relative h-96 perspective-1000 cursor-pointer group layered-card"
       onClick={() => setIsFlipped(!isFlipped)}
     >
       <div 
@@ -54,7 +54,8 @@ const MenuCard: React.FC<MenuCardProps> = ({
             />
             
             {/* Gradient Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
+            <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style={{ background: 'radial-gradient(circle at 15% 15%, rgba(255,255,255,0.2), transparent 55%)' }} />
             
             {/* Badges */}
             <div className="absolute top-4 right-4 flex flex-col gap-2">

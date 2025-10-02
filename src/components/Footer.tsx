@@ -25,7 +25,7 @@ const Footer = () => {
             <h3 className="font-display font-bold text-lg text-primary mb-4">Kontakt</h3>
             <div className="text-muted-foreground text-sm space-y-1">
               <p>Bahnhofstraße 42</p>
-              <p>80335 München</p>
+              <p>80335 Braunschweig</p>
               <p className="mt-2">Tel: +49 89 1234 5678</p>
               <p>info@mutter-habe-nicht.de</p>
             </div>

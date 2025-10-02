@@ -2,7 +2,8 @@ import React, { useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import RestaurantStory from "@/components/RestaurantStory";
-import EnhancedMenuHighlights from "@/components/EnhancedMenuHighlights";
+import ImpressumSection from "@/components/ImpressumSection";
+import FullMenuSection from "../components/FullMenuSection";
 import EnhancedReservation from "@/components/EnhancedReservation";
 import ImageGallery from "@/components/ImageGallery";
 import EnhancedFeatures from "@/components/EnhancedFeatures";
@@ -64,12 +65,29 @@ const Index = () => {
         <Hero />
         <RestaurantStory />
         <TrustBadges />
-        <EnhancedMenuHighlights />
+        <FullMenuSection />
         <ImageGallery />
         <EnhancedReservation />
         <EnhancedFeatures />
         <TestimonialsCarousel />
         <ChefSection />
+        <ImpressumSection />
+        <section id="privacy" className="w-full bg-secondary/30 py-12">
+          <div className="container px-4 sm:px-6 lg:px-8 mx-auto text-center">
+            <h2 className="text-2xl font-display font-semibold text-primary mb-4">Datenschutz</h2>
+            <p className="text-sm text-muted-foreground max-w-2xl mx-auto">
+              Ausführliche Informationen zu unserem Umgang mit personenbezogenen Daten folgen in Kürze. Bitte kontaktieren Sie uns telefonisch für aktuelle Hinweise zu Datenschutz und Datenverarbeitung.
+            </p>
+          </div>
+        </section>
+        <section id="terms" className="w-full bg-background py-12">
+          <div className="container px-4 sm:px-6 lg:px-8 mx-auto text-center">
+            <h2 className="text-2xl font-display font-semibold text-primary mb-4">AGB</h2>
+            <p className="text-sm text-muted-foreground max-w-2xl mx-auto">
+              Unsere Allgemeinen Geschäftsbedingungen werden derzeit aktualisiert. Für verbindliche Informationen wenden Sie sich bitte direkt an unser Restaurantteam.
+            </p>
+          </div>
+        </section>
       </main>
       <EnhancedFooter />
       <FloatingActionButton />

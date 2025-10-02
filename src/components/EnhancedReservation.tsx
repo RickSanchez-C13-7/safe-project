@@ -67,7 +67,7 @@ const EnhancedReservation = () => {
   return (
     <section id="reservation" className="w-full bg-gradient-to-br from-warm-gradient to-background py-12">
       <div className="container px-4 sm:px-6 lg:px-8 mx-auto max-w-4xl">
-        <div className="text-center mb-12">
+        <div className="text-center mb-12 glass-card-enhanced layered-card p-8">
           <div className="restaurant-chip mx-auto mb-4">
             <span>Tisch reservieren</span>
           </div>
@@ -81,7 +81,7 @@ const EnhancedReservation = () => {
 
         {/* Progress Indicator */}
         {step <= totalSteps && (
-          <div className="mb-8">
+          <div className="mb-8 glass-card-enhanced layered-card p-6">
             <div className="flex justify-between items-center max-w-md mx-auto">
               {[1, 2, 3].map((s) => (
                 <React.Fragment key={s}>
@@ -110,7 +110,7 @@ const EnhancedReservation = () => {
           </div>
         )}
 
-        <div className="glass-card-enhanced p-6 sm:p-8">
+        <div className="glass-card-enhanced layered-card p-6 sm:p-8">
           <form onSubmit={handleSubmit}>
             {/* Step 1: Basic Information */}
             {step === 1 && (

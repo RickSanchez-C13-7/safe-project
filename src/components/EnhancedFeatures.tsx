@@ -34,9 +34,7 @@ const FeatureCard = ({ icon, title, description, index }: FeatureCardProps) => {
     <div
       ref={cardRef}
       className={`
-        group relative glass-card-enhanced p-8 
-        transition-all duration-700 cursor-pointer
-        hover:scale-105 hover:shadow-glow
+        group relative glass-card-enhanced layered-card p-8 card-tilt cursor-pointer
         ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'}
       `}
       style={{ 
@@ -46,8 +44,8 @@ const FeatureCard = ({ icon, title, description, index }: FeatureCardProps) => {
       {/* Icon Container with Gradient */}
       <div className="relative mb-6">
         <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent opacity-10 rounded-2xl blur-xl group-hover:opacity-20 transition-opacity duration-500" />
-        <div className="relative w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform duration-500">
-          <div className="group-hover:rotate-12 transition-transform duration-500">
+        <div className="relative w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center text-primary transition-transform duration-500 group-hover:scale-105 group-hover:-translate-y-1">
+          <div className="transition-transform duration-500 group-hover:rotate-6">
             {icon}
           </div>
         </div>

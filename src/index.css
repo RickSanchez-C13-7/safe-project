@@ -294,6 +294,148 @@
   .nav-link {
     @apply relative text-foreground hover:text-primary py-2 transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-primary after:transition-all hover:after:w-full;
   }
+
+  .glass-nav-base {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.05));
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    box-shadow: 0 20px 40px rgba(17, 25, 40, 0.12);
+    transition: background 0.6s ease, border-color 0.6s ease, box-shadow 0.6s ease;
+  }
+
+  .glass-nav {
+    background: linear-gradient(135deg, rgba(243, 237, 231, 0.45), rgba(255, 255, 255, 0.2));
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 30px rgba(17, 25, 40, 0.08);
+  }
+
+  .glass-nav-active {
+    background: linear-gradient(135deg, rgba(231, 222, 213, 0.9), rgba(255, 255, 255, 0.6));
+    border-color: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 25px 45px rgba(17, 25, 40, 0.18);
+  }
+
+  .hero-glass {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 25px 55px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(22px) saturate(160%);
+    -webkit-backdrop-filter: blur(22px) saturate(160%);
+    border-radius: 26px;
+    padding: clamp(2.5rem, 4vw, 4rem);
+    transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.8s ease;
+  }
+
+  .hero-glass:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 30px 65px rgba(0, 0, 0, 0.28);
+  }
+
+  .hero-orb {
+    position: absolute;
+    width: clamp(12rem, 18vw, 22rem);
+    height: clamp(12rem, 18vw, 22rem);
+    border-radius: 9999px;
+    filter: blur(40px);
+    opacity: 0.55;
+    animation: orbFloat 16s ease-in-out infinite;
+  }
+
+  .hero-orb-1 {
+    top: 8%;
+    left: 10%;
+    background: radial-gradient(circle at 30% 30%, rgba(231, 196, 150, 0.9), rgba(199, 69, 37, 0.45));
+    animation-delay: 0s;
+  }
+
+  .hero-orb-2 {
+    bottom: 12%;
+    right: 8%;
+    background: radial-gradient(circle at 70% 70%, rgba(226, 174, 88, 0.85), rgba(255, 255, 255, 0.2));
+    animation-delay: 4s;
+  }
+
+  .hero-orb-3 {
+    top: 40%;
+    right: 45%;
+    background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.18), rgba(212, 162, 74, 0.55));
+    animation-delay: 8s;
+  }
+
+  .hover-elevate {
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease;
+  }
+
+  .hover-elevate:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 20px 48px rgba(17, 25, 40, 0.16);
+  }
+
+  .card-tilt {
+    position: relative;
+    transform: perspective(1200px) rotateX(0deg) rotateY(0deg) translateZ(0);
+    transform-style: preserve-3d;
+    transition:
+      transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.6s ease,
+      border-color 0.6s ease;
+  }
+
+  .card-tilt::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(circle at 30% 10%, rgba(255, 255, 255, 0.35), transparent 60%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+  }
+
+  .card-tilt:hover {
+    transform: perspective(1200px) rotateX(4deg) rotateY(-5deg) translateY(-6px);
+    box-shadow:
+      0 24px 48px rgba(17, 25, 40, 0.18),
+      0 12px 24px rgba(17, 25, 40, 0.12);
+  }
+
+  .card-tilt:hover::after {
+    opacity: 1;
+  }
+
+  .card-tilt-active {
+    transform: perspective(1200px) rotateX(0deg) rotateY(0deg) translateY(0);
+  }
+
+  .layered-card {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .layered-card::before,
+  .layered-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+  }
+
+  .layered-card::before {
+    background: radial-gradient(circle at 20% -10%, rgba(255, 255, 255, 0.55), transparent 60%);
+    mix-blend-mode: screen;
+  }
+
+  .layered-card::after {
+    background: linear-gradient(145deg, rgba(12, 11, 10, 0.1) 0%, rgba(212, 162, 74, 0.18) 45%, rgba(255, 255, 255, 0.08) 100%);
+  }
+
+  .layered-card:hover::before,
+  .layered-card:hover::after {
+    opacity: 1;
+  }
 }
 
 .image-scale-in {

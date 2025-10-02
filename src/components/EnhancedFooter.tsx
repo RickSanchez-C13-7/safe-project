@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { MapPin, Phone, Mail, Clock, Facebook, Instagram, Twitter, Send, Heart } from 'lucide-react';
+import muhaLogo from '/muha.png';
 import { toast } from 'sonner';
 
 const EnhancedFooter = () => {
@@ -35,12 +36,15 @@ const EnhancedFooter = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* About */}
           <div>
-            <h3 className="font-display font-bold text-xl text-primary mb-4">
-              Mutter Habe Nicht
-            </h3>
+            <div className="flex items-center gap-3 mb-4">
+              <img src={muhaLogo} alt="Mutter Habenicht Logo" className="h-12 w-auto drop-shadow-md" loading="lazy" />
+              <h3 className="font-display font-bold text-xl text-primary">
+                Mutter Habenicht
+              </h3>
+            </div>
             <p className="text-muted-foreground text-sm mb-6 leading-relaxed">
               Authentische deutsche Küche mit Herz und Tradition seit 1985. 
-              Erleben Sie echte Gastfreundschaft in München.
+              Erleben Sie echte Gastfreundschaft in Braunschweig.
             </p>
             
             {/* Social Links */}
@@ -130,7 +134,7 @@ const EnhancedFooter = () => {
                 className="flex items-start gap-2 text-muted-foreground hover:text-primary transition-colors group"
               >
                 <MapPin className="w-4 h-4 mt-0.5 group-hover:scale-110 transition-transform" />
-                <span>Bahnhofstraße 42<br />80335 München</span>
+                <span>{/* TODO: Replace with actual Braunschweig address once confirmed */}Bahnhofstraße 42<br />80335 Braunschweig</span>
               </a>
             </div>
 
@@ -170,18 +174,18 @@ const EnhancedFooter = () => {
 
             {/* Made with love */}
             <p className="text-sm text-muted-foreground flex items-center gap-2">
-              Made with <Heart className="w-4 h-4 text-red-500 fill-red-500 animate-pulse" /> in München
+              Made with <Heart className="w-4 h-4 text-red-500 fill-red-500 animate-pulse" /> in Braunschweig
             </p>
 
             {/* Legal Links */}
             <div className="flex gap-4 text-sm">
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href="#privacy" className="text-muted-foreground hover:text-primary transition-colors">
                 Datenschutz
               </a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href="#impressum" className="text-muted-foreground hover:text-primary transition-colors">
                 Impressum
               </a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href="#terms" className="text-muted-foreground hover:text-primary transition-colors">
                 AGB
               </a>
             </div>

@@ -12,7 +12,7 @@ interface Testimonial {
 
 const testimonials: Testimonial[] = [
   {
-    content: "Das beste Schnitzel außerhalb Münchens! Die Atmosphäre ist so warm und einladend, dass man sich sofort wie zu Hause fühlt. Der Service ist erstklassig.",
+    content: "Das beste Schnitzel außerhalb Braunschweigs! Die Atmosphäre ist so warm und einladend, dass man sich sofort wie zu Hause fühlt. Der Service ist erstklassig.",
     author: "Klaus Müller",
     role: "Stammgast seit 2018",
     rating: 5,

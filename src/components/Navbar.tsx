@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { Menu, X } from "lucide-react";
-import restaurantLogo from "@/assets/restaurant-logo.png";
+import muhaLogo from "/muha.png";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -36,16 +36,14 @@ const Navbar = () => {
   return (
     <header
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 py-3 md:py-4 transition-all duration-300",
-        isScrolled 
-          ? "bg-background/95 backdrop-blur-md shadow-md" 
-          : "bg-background/80 backdrop-blur-sm"
+        "glass-nav-base fixed top-0 left-0 right-0 z-50 py-3 md:py-4 transition-all duration-500",
+        isScrolled ? "glass-nav-active" : "glass-nav"
       )}
     >
       <div className="container flex items-center justify-between px-4 sm:px-6 lg:px-8">
         <a 
           href="#" 
-          className="flex items-center space-x-3"
+          className="group flex items-center space-x-3"
           onClick={(e) => {
             e.preventDefault();
             scrollToTop();
@@ -53,12 +51,12 @@ const Navbar = () => {
           aria-label="Mutter Habe Nicht"
         >
           <img 
-            src={restaurantLogo} 
+            src={muhaLogo} 
             alt="Mutter Habe Nicht Logo" 
-            className="h-10 sm:h-12" 
+            className="h-12 sm:h-14 drop-shadow-md transition-transform duration-500 group-hover:scale-[1.03]" 
           />
           <span className="font-display font-bold text-xl sm:text-2xl text-primary">
-            Mutter Habe Nicht
+            Mutter Habenicht
           </span>
         </a>
 
