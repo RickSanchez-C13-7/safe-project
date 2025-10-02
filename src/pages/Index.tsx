@@ -2,13 +2,16 @@ import React, { useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import RestaurantStory from "@/components/RestaurantStory";
-import MenuHighlights from "@/components/MenuHighlights";
-import RestaurantDetails from "@/components/RestaurantDetails";
-import RestaurantShowcase from "@/components/RestaurantShowcase";
-import RestaurantFeatures from "@/components/RestaurantFeatures";
-import Testimonials from "@/components/Testimonials";
+import EnhancedMenuHighlights from "@/components/EnhancedMenuHighlights";
+import EnhancedReservation from "@/components/EnhancedReservation";
+import ImageGallery from "@/components/ImageGallery";
+import EnhancedFeatures from "@/components/EnhancedFeatures";
+import TestimonialsCarousel from "@/components/TestimonialsCarousel";
+import TrustBadges from "@/components/TrustBadges";
 import ChefSection from "@/components/ChefSection";
-import Footer from "@/components/Footer";
+import EnhancedFooter from "@/components/EnhancedFooter";
+import ScrollProgress from "@/components/ScrollProgress";
+import FloatingActionButton from "@/components/FloatingActionButton";
 
 const Index = () => {
   useEffect(() => {
@@ -55,18 +58,21 @@ const Index = () => {
 
   return (
     <div className="min-h-screen">
+      <ScrollProgress />
       <Navbar />
-      <main className="space-y-4 sm:space-y-8">
+      <main className="space-y-0">
         <Hero />
         <RestaurantStory />
-        <MenuHighlights />
-        <RestaurantDetails />
-        <RestaurantShowcase />
-        <RestaurantFeatures />
-        <Testimonials />
+        <TrustBadges />
+        <EnhancedMenuHighlights />
+        <ImageGallery />
+        <EnhancedReservation />
+        <EnhancedFeatures />
+        <TestimonialsCarousel />
         <ChefSection />
       </main>
-      <Footer />
+      <EnhancedFooter />
+      <FloatingActionButton />
     </div>
   );
 };

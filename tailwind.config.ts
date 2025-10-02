@@ -1,5 +1,6 @@
 
 import type { Config } from "tailwindcss";
+import tailwindcssAnimate from "tailwindcss-animate";
 
 export default {
 	darkMode: ["class"],
@@ -137,7 +138,6 @@ export default {
 				'accordion-down': 'accordion-down 0.2s ease-out',
 				'accordion-up': 'accordion-up 0.2s ease-out',
 				'fade-in': 'fade-in 0.7s ease-out forwards',
-				'fade-in-right': 'fade-in-right 0.7s ease-out forwards',
 				'fade-in-left': 'fade-in-left 0.7s ease-out forwards',
 				'pulse-slow': 'pulse-slow 3s infinite',
 				'float': 'float 6s ease-in-out infinite'
@@ -145,19 +145,28 @@ export default {
 			backgroundImage: {
 				'hero-gradient': 'linear-gradient(135deg, hsla(12, 76%, 45%, 1) 0%, hsla(35, 80%, 55%, 1) 100%)',
 				'warm-gradient': 'linear-gradient(180deg, hsla(40, 30%, 92%, 1) 0%, hsla(40, 20%, 97%, 1) 100%)',
-				'restaurant-gradient': 'linear-gradient(180deg, rgba(199, 69, 37, 0.1) 0%, rgba(199, 69, 37, 0) 100%)',
+				'mesh-animated': 'linear-gradient(60deg, #c74525, #d4a24a, #8b4513, #daa520)',
+				'radial-warm': 'radial-gradient(circle at 30% 50%, rgba(212, 162, 74, 0.3) 0%, transparent 70%)',
+				'glass-gradient': 'linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.6))',
 			},
 			fontFamily: {
-				'sans': ['Inter', 'sans-serif'],
-				'display': ['Brockmann', 'SF Pro Display', 'Inter', 'sans-serif'],
-				'brockmann': ['Brockmann', 'serif'],
-				'playfair': ['"Playfair Display"', 'serif'],
+				// Luxury Typography System
+				'display': ['Cormorant Garamond', 'Playfair Display', 'serif'],
+				'body': ['Lora', 'Georgia', 'serif'],
+				'accent': ['Cinzel', 'Cormorant Garamond', 'serif'],
+				'ui': ['Tenor Sans', 'sans-serif'],
+				'script': ['Tangerine', 'cursive'],
+				'sans': ['Tenor Sans', 'Inter', 'sans-serif'],
+				'serif': ['Lora', 'Georgia', 'serif'],
+				'brockmann': ['Brockmann', 'Cormorant Garamond', 'serif'],
 			},
 			boxShadow: {
 				'elegant': '0 4px 20px rgba(0, 0, 0, 0.08)',
 				'elegant-hover': '0 8px 30px rgba(0, 0, 0, 0.12)',
+				'dramatic': '0 25px 50px -12px rgba(0, 0, 0, 0.25)',
+				'glow': '0 0 20px rgba(212, 162, 74, 0.5)'
 			}
 		}
 	},
-	plugins: [require("tailwindcss-animate")],
+	plugins: [tailwindcssAnimate],
 } satisfies Config;

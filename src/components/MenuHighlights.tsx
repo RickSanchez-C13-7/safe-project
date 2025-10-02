@@ -31,15 +31,18 @@ const MenuHighlights = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
-          <div className="bg-card p-6 rounded-xl border border-border hover:shadow-lg transition-shadow">
+          <div className="glass-card-enhanced p-6 opacity-0 fade-in-up" style={{ animationDelay: '0.1s' }}>
+            <div className="text-4xl mb-4">🥨</div>
             <h3 className="text-xl font-display font-bold mb-2 text-primary">Vorspeisen</h3>
             <p className="text-muted-foreground mb-4">Laugenbrezel • Käsespätzle • Kartoffelsalat</p>
           </div>
-          <div className="bg-card p-6 rounded-xl border border-border hover:shadow-lg transition-shadow">
+          <div className="glass-card-enhanced p-6 opacity-0 fade-in-up" style={{ animationDelay: '0.2s' }}>
+            <div className="text-4xl mb-4">🍖</div>
             <h3 className="text-xl font-display font-bold mb-2 text-primary">Hauptgerichte</h3>
             <p className="text-muted-foreground mb-4">Schnitzel • Sauerbraten • Bratwurst • Schweinebraten</p>
           </div>
-          <div className="bg-card p-6 rounded-xl border border-border hover:shadow-lg transition-shadow">
+          <div className="glass-card-enhanced p-6 opacity-0 fade-in-up" style={{ animationDelay: '0.3s' }}>
+            <div className="text-4xl mb-4">🍰</div>
             <h3 className="text-xl font-display font-bold mb-2 text-primary">Desserts</h3>
             <p className="text-muted-foreground mb-4">Apfelstrudel • Schwarzwälder Kirschtorte • Kaiserschmarrn</p>
           </div>
