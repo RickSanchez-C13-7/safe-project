@@ -27,6 +27,4 @@
     <circle cx="100" cy="220" r="24" fill="#6cbe8a" opacity="0.4" />
   </g>
   <ellipse cx="450" cy="820" rx="210" ry="50" fill="rgba(9,14,24,0.64)" />
-  <text x="150" y="780" fill="rgba(255,255,255,0.82)" font-family="'Cinzel', serif" font-size="50" letter-spacing="6">ZERO-PROOF SIGNATURES</text>
-  <text x="150" y="834" fill="rgba(243,201,139,0.85)" font-family="'Manrope', sans-serif" font-size="24" letter-spacing="8">HERBAL INFUSIONS · COLD-PRESSED JUICES</text>
 </svg>

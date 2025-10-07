@@ -28,6 +28,4 @@
     <circle cx="150" cy="240" r="22" fill="#f169b4" opacity="0.55" />
     <circle cx="270" cy="230" r="20" fill="#f3c98b" opacity="0.6" />
   </g>
-  <text x="150" y="780" fill="rgba(255,255,255,0.82)" font-family="'Cinzel', serif" font-size="50" letter-spacing="6">PASTA AFTER DARK</text>
-  <text x="150" y="834" fill="rgba(243,201,139,0.85)" font-family="'Manrope', sans-serif" font-size="24" letter-spacing="8">SLOW SIMMERED · MIDNIGHT COMFORT</text>
 </svg>

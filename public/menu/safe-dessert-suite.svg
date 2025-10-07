@@ -29,6 +29,4 @@
     <rect x="270" y="260" width="36" height="70" rx="18" fill="rgba(241,105,180,0.35)" />
     <path d="M100 100c20-40 60-60 80-60s60 20 80 60" stroke="rgba(243,201,139,0.45)" stroke-width="3" fill="none" />
   </g>
-  <text x="150" y="780" fill="rgba(255,255,255,0.82)" font-family="'Cinzel', serif" font-size="52" letter-spacing="6">SWEET GOODNIGHT</text>
-  <text x="150" y="834" fill="rgba(243,201,139,0.85)" font-family="'Manrope', sans-serif" font-size="24" letter-spacing="8">HANDCRAFTED · SEASONAL PAIRINGS</text>
 </svg>
