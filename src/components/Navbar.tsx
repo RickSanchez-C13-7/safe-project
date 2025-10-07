@@ -71,7 +71,7 @@ const Navbar = () => {
           >
             Lounge
           </a>
-          <a href="#menu" className="nav-link">Signature-Menü</a>
+          <a href="#full-menu" className="nav-link">Signature-Menü</a>
           <a href="#about" className="nav-link">Erlebnis</a>
           <a href="#testimonials" className="nav-link">Stimmen</a>
           <a href="#reservation" className="nav-link">Reservierung</a>
@@ -118,7 +118,7 @@ const Navbar = () => {
             Lounge
           </a>
           <a
-            href="#menu"
+            href="#full-menu"
             className="text-lg font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary/60 transition"
             onClick={() => {
               setIsMenuOpen(false);
