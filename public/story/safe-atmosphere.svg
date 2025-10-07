@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1016" />
+      <stop offset="50%" stop-color="#1a1d2e" />
+      <stop offset="100%" stop-color="#2d2044" />
+    </linearGradient>
+    <radialGradient id="purple" cx="0.3" cy="0.4" r="0.7">
+      <stop offset="0%" stop-color="#6c4168" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#6c4168" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="warm" cx="0.75" cy="0.25" r="0.6">
+      <stop offset="0%" stop-color="#f3c98b" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#f3c98b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <circle cx="480" cy="360" r="520" fill="url(#purple)" />
+  <circle cx="1200" cy="240" r="420" fill="url(#warm)" />
+  <g opacity="0.75">
+    <rect x="200" y="200" width="600" height="500" rx="28" fill="rgba(13,18,30,0.65)" />
+    <rect x="220" y="220" width="560" height="460" rx="24" fill="rgba(108,65,104,0.22)" />
+    <circle cx="340" cy="350" r="48" fill="rgba(243,201,139,0.45)" />
+    <circle cx="660" cy="480" r="56" fill="rgba(241,105,180,0.4)" />
+    <rect x="380" y="580" width="240" height="80" rx="40" fill="rgba(243,201,139,0.35)" />
+  </g>
+  <g opacity="0.68">
+    <rect x="900" y="300" width="500" height="420" rx="26" fill="rgba(13,18,30,0.6)" />
+    <rect x="920" y="320" width="460" height="380" rx="22" fill="rgba(108,65,104,0.18)" />
+    <path d="M1040 480l80-60 80 60-80 60z" fill="rgba(243,201,139,0.5)" />
+  </g>
+</svg>

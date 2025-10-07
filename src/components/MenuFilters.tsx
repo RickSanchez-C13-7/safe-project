@@ -42,8 +42,8 @@ const MenuFilters: React.FC<MenuFiltersProps> = ({ activeFilters, onFilterChange
           className={`
             group relative px-6 py-3 rounded-full font-medium text-sm transition-all duration-300
             ${isActive(filter.id)
-              ? 'bg-primary text-white shadow-glow scale-105'
-              : 'bg-white text-muted-foreground hover:bg-secondary hover:text-primary shadow-md hover:shadow-lg'
+              ? "bg-primary text-primary-foreground shadow-glow scale-105"
+              : "bg-white/90 text-slate-900 hover:bg-primary/10 hover:text-primary shadow-md hover:shadow-lg"
             }
             opacity-0 fade-in-up
           `}

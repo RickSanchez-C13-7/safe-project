@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c111d" />
+      <stop offset="45%" stop-color="#182338" />
+      <stop offset="100%" stop-color="#232f45" />
+    </linearGradient>
+    <radialGradient id="highlight" cx="0.68" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#f3c98b" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#f3c98b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="berry" cx="0.32" cy="0.64" r="0.52">
+      <stop offset="0%" stop-color="#f169b4" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#f169b4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f169b4" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#f3c98b" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <circle cx="1100" cy="240" r="420" fill="url(#highlight)" />
+  <circle cx="480" cy="620" r="420" fill="url(#berry)" />
+  <g transform="translate(500 200)" opacity="0.9">
+    <path d="M220 40h200l-20 200c-6 54-46 94-92 120-46-26-86-66-92-120z" fill="url(#glass)" />
+    <path d="M240 0h160l-34 300c-8 76-56 120-88 142-32-22-80-66-88-142z" fill="rgba(255,255,255,0.12)" />
+    <rect x="260" y="320" width="100" height="28" rx="14" fill="rgba(243,201,139,0.75)" />
+    <rect x="242" y="352" width="136" height="18" rx="9" fill="rgba(255,255,255,0.24)" />
+  </g>
+</svg>

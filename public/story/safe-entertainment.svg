@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191c25" />
+      <stop offset="50%" stop-color="#22283b" />
+      <stop offset="100%" stop-color="#2d2140" />
+    </linearGradient>
+    <radialGradient id="pink" cx="0.25" cy="0.35" r="0.65">
+      <stop offset="0%" stop-color="#f169b4" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#f169b4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="gold2" cx="0.7" cy="0.3" r="0.6">
+      <stop offset="0%" stop-color="#f3c98b" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#f3c98b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="purple2" cx="0.5" cy="0.75" r="0.5">
+      <stop offset="0%" stop-color="#6c4168" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#6c4168" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <circle cx="400" cy="320" r="520" fill="url(#pink)" />
+  <circle cx="1120" cy="280" r="460" fill="url(#gold2)" />
+  <circle cx="800" cy="680" r="400" fill="url(#purple2)" />
+  <g transform="translate(580 180)" opacity="0.88">
+    <rect x="0" y="340" width="480" height="200" rx="36" fill="rgba(13,18,30,0.75)" stroke="rgba(243,201,139,0.42)" stroke-width="3" />
+    <circle cx="100" cy="440" r="72" fill="rgba(21,29,44,0.8)" stroke="#f169b4" stroke-width="8" />
+    <circle cx="100" cy="440" r="44" fill="rgba(241,105,180,0.35)" />
+    <circle cx="380" cy="440" r="72" fill="rgba(21,29,44,0.8)" stroke="#d4a24a" stroke-width="8" />
+    <circle cx="380" cy="440" r="44" fill="rgba(243,201,139,0.35)" />
+    <rect x="160" y="300" width="160" height="56" rx="20" fill="rgba(243,201,139,0.8)" />
+    <path d="M240 120c70 0 120 90 140 200h-48c-18-68-48-124-92-124s-76 56-94 124h-48c24-110 72-200 142-200z" fill="rgba(243,201,139,0.28)" />
+    <path d="M140 80l-12-68h224l-12 68z" fill="rgba(241,105,180,0.42)" />
+    <rect x="200" y="380" width="80" height="12" rx="6" fill="rgba(241,105,180,0.55)" />
+    <rect x="200" y="410" width="80" height="12" rx="6" fill="rgba(243,201,139,0.55)" />
+  </g>
+  <g opacity="0.6" transform="translate(200 120)">
+    <path d="M0 300l100-200 100 200-100 60z" fill="rgba(241,105,180,0.35)" />
+    <path d="M1200 340l-120-220-120 220 120 70z" fill="rgba(243,201,139,0.32)" />
+  </g>
+</svg>

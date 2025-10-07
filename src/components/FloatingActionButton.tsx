@@ -82,7 +82,7 @@ const FloatingActionButton = () => {
           <a
             key={index}
             href={action.href}
-            className="group relative flex items-center gap-3 bg-white/90 backdrop-blur rounded-full shadow-dramatic hover:shadow-glow transition-all duration-300 card-tilt"
+            className="group relative flex items-center gap-3 bg-white/95 text-slate-900 backdrop-blur rounded-full shadow-dramatic hover:shadow-glow transition-all duration-300 card-tilt"
             style={{ transitionDelay: `${index * 50}ms` }}
           >
             <div className="bg-primary text-white p-3 rounded-full">

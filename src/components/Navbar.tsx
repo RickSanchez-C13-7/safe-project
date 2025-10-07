@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { Menu, X } from "lucide-react";
-import muhaLogo from "/muha.png";
+import safeLogo from "/IMG_8641.jpg";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -29,7 +29,6 @@ const Navbar = () => {
     
     if (isMenuOpen) {
       setIsMenuOpen(false);
-      document.body.style.overflow = '';
     }
   };
 
@@ -41,62 +40,74 @@ const Navbar = () => {
       )}
     >
       <div className="container flex items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a 
-          href="#" 
+        <a
+          href="#"
           className="group flex items-center space-x-3"
           onClick={(e) => {
             e.preventDefault();
             scrollToTop();
           }}
-          aria-label="Mutter Habe Nicht"
+          aria-label="SAFE Lounge"
         >
-          <img 
-            src={muhaLogo} 
-            alt="Mutter Habe Nicht Logo" 
-            className="h-12 sm:h-14 drop-shadow-md transition-transform duration-500 group-hover:scale-[1.03]" 
+          <img
+            src={safeLogo}
+            alt="SAFE Lounge Logo"
+            className="h-12 sm:h-14 drop-shadow-md transition-transform duration-500 group-hover:scale-[1.03] rounded-sm"
           />
           <span className="font-display font-bold text-xl sm:text-2xl text-primary">
-            Mutter Habenicht
+            SAFE
           </span>
         </a>
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex space-x-8">
-          <a 
-            href="#" 
+          <a
+            href="#"
             className="nav-link"
             onClick={(e) => {
               e.preventDefault();
               scrollToTop();
             }}
           >
-            Home
+            Lounge
           </a>
-          <a href="#menu" className="nav-link">Menü</a>
-          <a href="#about" className="nav-link">Über Uns</a>
-          <a href="#testimonials" className="nav-link">Bewertungen</a>
+          <a href="#menu" className="nav-link">Signature-Menü</a>
+          <a href="#about" className="nav-link">Erlebnis</a>
+          <a href="#testimonials" className="nav-link">Stimmen</a>
           <a href="#reservation" className="nav-link">Reservierung</a>
         </nav>
 
         {/* Mobile menu button */}
-        <button 
-          className="md:hidden text-foreground p-3 focus:outline-none" 
+        <button
+          className="md:hidden text-foreground p-3 focus:outline-none"
           onClick={toggleMenu}
-          aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+          aria-label={isMenuOpen ? "Menü schließen" : "Menü öffnen"}
         >
           {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
       {/* Mobile Navigation */}
-      <div className={cn(
-        "fixed inset-0 z-40 bg-background flex flex-col pt-20 px-6 md:hidden transition-all duration-300 ease-in-out",
-        isMenuOpen ? "opacity-100 translate-x-0" : "opacity-0 translate-x-full pointer-events-none"
-      )}>
-        <nav className="flex flex-col space-y-6 items-center mt-8">
-          <a 
-            href="#" 
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary" 
+      <div
+        className={cn(
+          "fixed inset-0 z-40 bg-background/95 backdrop-blur-xl flex flex-col md:hidden transition-all duration-300 ease-in-out",
+          isMenuOpen ? "opacity-100 translate-x-0" : "opacity-0 translate-x-full pointer-events-none"
+        )}
+      >
+        <div className="flex items-center justify-between px-6 pt-6">
+          <span className="font-display text-lg font-semibold text-primary tracking-wide">SAFE Lounge</span>
+          <button
+            onClick={toggleMenu}
+            className="p-2 rounded-full bg-secondary/40 text-foreground hover:bg-secondary/60 transition"
+            aria-label="Menü schließen"
+          >
+            <X size={20} />
+          </button>
+        </div>
+        <nav className="flex flex-col space-y-5 items-center mt-10 px-6 pb-10">
+          <a
+            href="#"
+            className="text-lg font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary/60 transition"
             onClick={(e) => {
               e.preventDefault();
               scrollToTop();
@@ -104,41 +115,41 @@ const Navbar = () => {
               document.body.style.overflow = '';
             }}
           >
-            Home
+            Lounge
           </a>
-          <a 
-            href="#menu" 
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary" 
+          <a
+            href="#menu"
+            className="text-lg font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary/60 transition"
             onClick={() => {
               setIsMenuOpen(false);
               document.body.style.overflow = '';
             }}
           >
-            Menü
+            Signature-Menü
           </a>
-          <a 
-            href="#about" 
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary" 
+          <a
+            href="#about"
+            className="text-lg font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary/60 transition"
             onClick={() => {
               setIsMenuOpen(false);
               document.body.style.overflow = '';
             }}
           >
-            Über Uns
+            Erlebnis
           </a>
-          <a 
-            href="#testimonials" 
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary" 
+          <a
+            href="#testimonials"
+            className="text-lg font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary/60 transition"
             onClick={() => {
               setIsMenuOpen(false);
               document.body.style.overflow = '';
             }}
           >
-            Bewertungen
+            Stimmen
           </a>
-          <a 
-            href="#reservation" 
-            className="text-xl font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary" 
+          <a
+            href="#reservation"
+            className="text-lg font-medium py-3 px-6 w-full text-center rounded-lg hover:bg-secondary/60 transition"
             onClick={() => {
               setIsMenuOpen(false);
               document.body.style.overflow = '';

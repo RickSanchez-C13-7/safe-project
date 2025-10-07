@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c111e" />
+      <stop offset="60%" stop-color="#152039" />
+      <stop offset="100%" stop-color="#1b2746" />
+    </linearGradient>
+    <radialGradient id="highlight" cx="0.7" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#f8d7a6" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#f8d7a6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3c98b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#f3c98b" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <circle cx="1100" cy="200" r="420" fill="url(#highlight)" />
+  <circle cx="440" cy="680" r="360" fill="rgba(108,65,104,0.35)" />
+  <g transform="translate(720 240) scale(1.05)">
+    <path d="M160 0h80l-28 210c-8 74-70 122-70 122h-16s-62-48-70-122L58 0h80" fill="url(#glass)" opacity="0.82" />
+    <path d="M120 340h160c0 44-40 96-80 132-24 22-28 22-28 22s-4 0-28-22c-40-36-80-88-80-132z" fill="#d4a24a" opacity="0.4" />
+    <rect x="140" y="510" width="120" height="26" rx="13" fill="#f3c98b" opacity="0.8" />
+    <rect x="124" y="540" width="152" height="18" rx="9" fill="rgba(255,255,255,0.3)" />
+    <path d="M184 560h-48l-30 150h108z" fill="rgba(243,201,139,0.38)" />
+  </g>
+</svg>

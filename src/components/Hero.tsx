@@ -1,9 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { ArrowRight, ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
-import restaurantHero from "@/assets/restaurant-hero.jpg";
-import restaurantInterior from "@/assets/restaurant-interior.jpg";
-import germanFoodSpread from "@/assets/german-food-spread.jpg";
-import chefCooking from "@/assets/chef-cooking.jpg";
 
 const Hero = () => {
   const [scrollY, setScrollY] = useState(0);
@@ -22,47 +18,51 @@ const Hero = () => {
     () => [
       {
         id: 0,
-        tag: "Authentische Deutsche Küche",
-        headline: "Willkommen bei",
-        highlight: "Mutter Habe Nicht",
+        tag: "Signature Shisha Erlebnis",
+        headline: "Tauche ein in die Welt der",
+        highlight: "SAFE Lounge",
         description:
-          "Erleben Sie die Wärme echter Braunschweiger Gastfreundschaft mit Klassikern, die seit Generationen verfeinert wurden.",
-        primaryCta: { label: "Jetzt reservieren", href: "#reservation" },
-        secondaryCta: { label: "Unsere Speisekarte", href: "#menu" },
-        asset: restaurantHero,
+          "Seidiger Rauch trifft goldenes Licht und kuratierte Beats. Entdecke Braunschweigs Adresse für ultra-moderne Nächte.",
+        primaryCta: { label: "Jetzt Tisch reservieren", href: "#reservation" },
+        secondaryCta: { label: "Menü ansehen", href: "#menu" },
+        asset: "/hero/safe-lounge-shisha.svg",
+        alt: "Gäste genießen eine Signature-Shisha im SAFE Lounge Booth"
       },
       {
         id: 1,
-        tag: "Handwerk & Atmosphäre",
-        headline: "Genießen Sie den Abend",
-        highlight: "im historischen Gasthaus",
+        tag: "Kunstvolle Mixology",
+        headline: "Signature Cocktails komponiert",
+        highlight: "für nächtliche Geschichten",
         description:
-          "Von der gemütlichen Stube bis zur stimmungsvollen Terrasse – jedes Detail ist liebevoll gestaltet.",
-        primaryCta: { label: "Ambiente entdecken", href: "#gallery" },
-        secondaryCta: { label: "Über uns", href: "#about" },
-        asset: restaurantInterior,
+          "Genieße rare Spirits, Champagner-Tower und avantgardistische Signature-Drinks, die direkt am Tisch zubereitet werden.",
+        primaryCta: { label: "Cocktailkarte ansehen", href: "#menu" },
+        secondaryCta: { label: "Barteam kennenlernen", href: "#about" },
+        asset: "/hero/safe-lounge-cocktail.svg",
+        alt: "Mixologe flambiert einen Cocktail an der SAFE Bar"
       },
       {
         id: 2,
-        tag: "Regionale Spezialitäten",
-        headline: "Tradition auf dem Teller",
-        highlight: "mit modernen Akzenten",
+        tag: "Immersive Atmosphäre",
+        headline: "Verliere dich in",
+        highlight: "samtigen Klangwelten",
         description:
-          "Braunschweiger Mumme, Grünkohl mit Pinkel oder BBQ-Ribs – wir servieren Vielfalt mit Charakter.",
-        primaryCta: { label: "Gerichte ansehen", href: "#full-menu" },
-        secondaryCta: { label: "Chef empfiehlt", href: "#menu" },
-        asset: germanFoodSpread,
+          "Resident-DJs, Ambient-Saxophon und kuratierte Playlists schaffen ein multisensorisches Escape mit privaten Booths und VIP-Lounges.",
+        primaryCta: { label: "VIP-Booth buchen", href: "#reservation" },
+        secondaryCta: { label: "Galerie ansehen", href: "#gallery" },
+        asset: "/hero/safe-lounge-dj.svg",
+        alt: "Resident-DJ mit weichen Lichtinstallationen in der SAFE Lounge"
       },
       {
         id: 3,
-        tag: "Team mit Herz",
-        headline: "Kochen aus Leidenschaft",
-        highlight: "für unsere Gäste",
+        tag: "Kulinarische Highlights",
+        headline: "Genieße feine Bites",
+        highlight: "zu leuchtenden Nächten",
         description:
-          "Unser Küchenteam vereint Erfahrung, Innovationsfreude und viel Gefühl für Zutaten und Gäste.",
-        primaryCta: { label: "Team kennenlernen", href: "#features" },
-        secondaryCta: { label: "Feedback geben", href: "#contact" },
-        asset: chefCooking,
+          "Moderne mediterrane Small Plates, Midnight-Pizza und Dessert-Rituale, abgestimmt auf jedes Shisha-Profil.",
+        primaryCta: { label: "Tastings entdecken", href: "#full-menu" },
+        secondaryCta: { label: "Event planen", href: "#features" },
+        asset: "/hero/safe-lounge-fine-bites.svg",
+        alt: "Elegante Small Plates und Champagner auf einem SAFE Lounge Tisch"
       },
     ],
     []
@@ -142,25 +142,25 @@ const Hero = () => {
           
           <p 
             style={{ animationDelay: "0.5s" }} 
-            className="text-xl sm:text-2xl mb-10 leading-relaxed opacity-0 animate-fade-in text-white/90 font-normal max-w-2xl mx-auto"
+            className="text-base sm:text-xl md:text-2xl mb-8 sm:mb-10 leading-relaxed opacity-0 animate-fade-in text-white/90 font-normal max-w-2xl mx-auto px-2"
           >
             {activeSlide.description}
           </p>
           
           <div 
-            className="flex flex-col sm:flex-row gap-4 justify-center opacity-0 animate-fade-in" 
+            className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center opacity-0 animate-fade-in w-full sm:w-auto px-2"
             style={{ animationDelay: "0.7s" }}
           >
             <a 
               href={activeSlide.primaryCta.href}
-              className="button-primary button-magnetic hover-elevate inline-flex items-center justify-center group"
+              className="button-primary button-magnetic hover-elevate inline-flex items-center justify-center group w-full sm:w-auto text-sm sm:text-base"
             >
               {activeSlide.primaryCta.label}
               <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
             </a>
             <a 
               href={activeSlide.secondaryCta.href}
-              className="button-secondary button-magnetic hover-elevate inline-flex items-center justify-center bg-white/90 text-primary border-white hover:bg-white"
+              className="button-secondary button-magnetic hover-elevate inline-flex items-center justify-center bg-white/90 text-primary border-white hover:bg-white w-full sm:w-auto text-sm sm:text-base"
             >
               {activeSlide.secondaryCta.label}
             </a>

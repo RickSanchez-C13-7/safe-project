@@ -12,39 +12,44 @@ interface Testimonial {
 
 const testimonials: Testimonial[] = [
   {
-    content: "Das beste Schnitzel außerhalb Braunschweigs! Die Atmosphäre ist so warm und einladend, dass man sich sofort wie zu Hause fühlt. Der Service ist erstklassig.",
-    author: "Klaus Müller",
-    role: "Stammgast seit 2018",
+    content:
+      "SAFE ist mein neues Wohnzimmer. Tiefblaue Booths, eigens gemixte Signature-Smokes und ein Service, der jede Stimmung spürt – jedes Mal ein Erlebnis.",
+    author: "Mara \"Glow\" Lehmann",
+    role: "Event-Kuratorin & VIP-Gast",
+    rating: 5,
+    date: "Vor 4 Tagen"
+  },
+  {
+    content:
+      "Die Mixology-Crew serviert Kunst im Glas. Rauchige Old Fashioneds, flambierte Citrus-Sours – und alles perfekt abgestimmt auf unsere Pfeifen-Auswahl.",
+    author: "Sami Delacroix",
+    role: "Founder, Midnight Mix Society",
     rating: 5,
     date: "Vor 2 Wochen"
   },
   {
-    content: "Authentische deutsche Küche vom Feinsten. Die Spätzle sind hausgemacht und schmecken genau wie bei meiner Oma. Ein absolutes Muss für jeden, der echte deutsche Küche liebt!",
-    author: "Anna Schmidt",
-    role: "Food-Bloggerin",
+    content:
+      "Wir haben den SAFE Loft für ein Brand-Launch gebucht. Private DJ, Champagner-Fontäne, kuratiertes Fingerfood – unsere Gäste sprechen bis heute darüber.",
+    author: "Studio K",
+    role: "Creative Agency",
     rating: 5,
-    date: "Vor 1 Monat"
+    date: "Vor 6 Tagen"
   },
   {
-    content: "Wir feiern hier alle Familienfeste. Das Team ist wie eine erweiterte Familie geworden. Das Essen ist immer perfekt, und die Portionen sind großzügig!",
-    author: "Familie Weber",
-    role: "Stammgäste",
-    rating: 5,
-    date: "Vor 3 Tagen"
-  },
-  {
-    content: "Als gebürtiger Bayer bin ich sehr kritisch, was deutsche Küche angeht. Aber Mutter Habe Nicht hat mich vollkommen überzeugt. Qualität und Geschmack sind unübertroffen.",
-    author: "Hans Bauer",
-    role: "Restaurant-Kritiker",
+    content:
+      "Resident Thursdays sind Pflicht. Deep House, Saxophon-Loops und Signature Shishas mit gefrorenem Mundstück – perfekte Equation aus Sound und Flow.",
+    author: "DJ LYA",
+    role: "Resident Artist",
     rating: 5,
     date: "Vor 1 Woche"
   },
   {
-    content: "Die Atmosphäre ist gemütlich und authentisch. Man fühlt sich sofort wohl. Das Personal ist aufmerksam ohne aufdringlich zu sein. Absolut empfehlenswert!",
-    author: "Maria Schneider",
-    role: "Google Bewertung",
+    content:
+      "Als Hotelconcierge schicke ich anspruchsvolle Gäste nur noch hierher. Die Lounge liefert Luxus ohne Attitüde und nimmt Special Requests ernst.",
+    author: "Sven Rens",
+    role: "Concierge, Hotel am Dom",
     rating: 5,
-    date: "Vor 5 Tagen"
+    date: "Vor 3 Tagen"
   }
 ];
 
@@ -102,7 +107,7 @@ const TestimonialsCarousel = () => {
               ))}
             </div>
             <span className="text-lg font-semibold text-primary">5.0</span>
-            <span className="text-muted-foreground">({testimonials.length} Bewertungen)</span>
+            <span className="text-muted-foreground">({testimonials.length} Rezensionen)</span>
           </div>
         </div>
 
@@ -195,20 +200,20 @@ const TestimonialsCarousel = () => {
         {/* Trust Indicators */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 max-w-4xl mx-auto">
           <div className="text-center p-4 glass-card-enhanced">
-            <div className="text-3xl font-display font-bold text-primary mb-1">500+</div>
-            <div className="text-sm text-muted-foreground">Zufriedene Gäste</div>
+            <div className="text-3xl font-display font-bold text-primary mb-1">1200+</div>
+            <div className="text-sm text-muted-foreground">Nächtliche Gäste im Monat</div>
           </div>
           <div className="text-center p-4 glass-card-enhanced">
             <div className="text-3xl font-display font-bold text-primary mb-1">5.0</div>
-            <div className="text-sm text-muted-foreground">Durchschnittsbewertung</div>
+            <div className="text-sm text-muted-foreground">Google & Instagram Rating</div>
           </div>
           <div className="text-center p-4 glass-card-enhanced">
-            <div className="text-3xl font-display font-bold text-primary mb-1">40+</div>
-            <div className="text-sm text-muted-foreground">Jahre Erfahrung</div>
+            <div className="text-3xl font-display font-bold text-primary mb-1">18</div>
+            <div className="text-sm text-muted-foreground">Signature Shishas & Cocktails</div>
           </div>
           <div className="text-center p-4 glass-card-enhanced">
-            <div className="text-3xl font-display font-bold text-primary mb-1">100%</div>
-            <div className="text-sm text-muted-foreground">Authentisch</div>
+            <div className="text-3xl font-display font-bold text-primary mb-1">7</div>
+            <div className="text-sm text-muted-foreground">Nächte pro Woche geöffnet</div>
           </div>
         </div>
       </div>

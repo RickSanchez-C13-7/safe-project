@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d18" />
+      <stop offset="45%" stop-color="#101a2b" />
+      <stop offset="100%" stop-color="#17243a" />
+    </linearGradient>
+    <radialGradient id="citrus" cx="0.3" cy="0.25" r="0.55">
+      <stop offset="0%" stop-color="#f3c98b" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#f3c98b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="herbal" cx="0.75" cy="0.7" r="0.5">
+      <stop offset="0%" stop-color="#6cbe8a" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#6cbe8a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)" />
+  <circle cx="320" cy="240" r="340" fill="url(#citrus)" />
+  <circle cx="620" cy="640" r="320" fill="url(#herbal)" />
+  <g transform="translate(320 210)" opacity="0.92">
+    <rect x="80" y="0" width="160" height="420" rx="80" fill="rgba(255,255,255,0.12)" stroke="rgba(243,201,139,0.45)" stroke-width="4" />
+    <path d="M160 40c50 0 92 58 92 130s-42 130-92 130-92-58-92-130 42-130 92-130z" fill="rgba(243,201,139,0.38)" />
+    <path d="M80 360h160v32c0 38-28 74-80 114-48-40-80-76-80-114z" fill="#d4a24a" opacity="0.3" />
+    <circle cx="60" cy="120" r="34" fill="#f3c98b" opacity="0.6" />
+    <circle cx="260" cy="110" r="26" fill="#f169b4" opacity="0.35" />
+    <circle cx="100" cy="220" r="24" fill="#6cbe8a" opacity="0.4" />
+  </g>
+  <ellipse cx="450" cy="820" rx="210" ry="50" fill="rgba(9,14,24,0.64)" />
+  <text x="150" y="780" fill="rgba(255,255,255,0.82)" font-family="'Cinzel', serif" font-size="50" letter-spacing="6">ZERO-PROOF SIGNATURES</text>
+  <text x="150" y="834" fill="rgba(243,201,139,0.85)" font-family="'Manrope', sans-serif" font-size="24" letter-spacing="8">HERBAL INFUSIONS · COLD-PRESSED JUICES</text>
+</svg>

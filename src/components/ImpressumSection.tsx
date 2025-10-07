@@ -16,69 +16,69 @@ const contactDetails = [
   {
     label: "Anschrift",
     value: [
-      "Mutter Habenicht",
-      "Papenstieg 3",
-      "D-38100 Braunschweig | Germany",
+      "SAFE Lounge GmbH",
+      "Platzhalterstraße 1",
+      "D-38100 Braunschweig",
     ],
     icon: <MapPin className="w-5 h-5" />, 
   },
   {
     label: "Telefon",
-    value: ["+49 (531) 45956"],
+    value: ["+49 (0)531 000000"],
     icon: <Phone className="w-5 h-5" />,
-    link: "tel:+4953145956",
+    link: "tel:+49531000000",
   },
   {
     label: "E-Mail",
-    value: ["mutter-habenicht@t-online.de"],
+    value: ["hello@safe-lounge.de"],
     icon: <Mail className="w-5 h-5" />,
-    link: "mailto:mutter-habenicht@t-online.de",
+    link: "mailto:hello@safe-lounge.de",
   },
 ];
 
 const onlinePresences = [
-  "http://www.mutter-habenicht.de",
-  "http://www.mutter-habenicht.com",
-  "http://www.mutterhabenicht.de",
-  "http://www.mutterhabenicht.com",
+  "https://safe-lounge.de",
+  "https://instagram.com/safe_lounge_bs",
+  "https://facebook.com/safeloungebraunschweig",
+  "https://safe.heymenue.de",
 ];
 
 const legalDetails = [
-  { label: "Inhaberin", value: "Heike Mutz" },
-  { label: "Vertretungsberechtigte Geschäftsführerin", value: "Heike Mutz" },
+  { label: "Geschäftsführung", value: "SAFE Management Team" },
+  { label: "Handelsregister", value: "Amtsgericht Braunschweig, HRB 00000 (Platzhalter)" },
+  { label: "USt-IdNr.", value: "DE000000000 (Platzhalter)" },
   { label: "Finanzamt", value: "Braunschweig" },
-  { label: "Umsatzsteuernummer", value: "14/123/12342" },
-  { label: "Aufsichtsbehörde", value: "Ordnungsamt Braunschweig" },
-  { label: "Registergericht", value: "Amtsgericht Braunschweig" },
+  { label: "Aufsichtsbehörde", value: "Gewerbeaufsicht Braunschweig" },
+  { label: "Verantwortlich i.S.d. § 55 RStV", value: "SAFE Lounge GmbH" },
 ];
 
 const policyNotice = [
-  "Der Eigentümer dieses Internetauftritts widerspricht ausdrücklich der Nutzung der veröffentlichten Kontaktdaten zu Marketingzwecken gemäß §28 und §29 BDSG.",
-  "Bitte entfernen Sie unsere Kontaktdaten rechtzeitig aus Ihrem Verteiler, sofern Sie uns Werbematerial zugesandt haben.",
-  "Bei wiederholter Zusendung unverlangter Werbung behalten wir uns eine sofortige und kostenpflichtige Abmahnung vor.",
+  "Die SAFE Lounge widerspricht der Nutzung veröffentlichter Kontakte zu Werbezwecken gemäß §7 UWG.",
+  "Bitte nutzen Sie unsere offiziellen Channels für Kooperationsanfragen und entfernen Sie uns aus Spam-Verteilern.",
+  "Bei wiederholten unverlangten Zusendungen behalten wir uns rechtliche Schritte vor.",
 ];
 
 const liabilityClausesDE = [
-  "Mutter Habenicht übernimmt keinerlei Gewähr für die Aktualität, Korrektheit, Vollständigkeit oder Qualität der bereitgestellten Informationen. Alle Angebote sind freibleibend und unverbindlich und können ohne Ankündigung verändert, ergänzt oder gelöscht werden.",
-  "Bei direkten oder indirekten Verweisen auf fremde Webseiten (\"Links\") haftet Mutter Habenicht nur, wenn rechtswidrige Inhalte bekannt sind und eine technische Verhinderung zumutbar wäre. Zum Zeitpunkt der Linksetzung waren keine illegalen Inhalte erkennbar.",
-  "Mutter Habenicht ist bestrebt, Urheberrechte zu beachten und ausschließlich eigene oder lizenzfreie Inhalte zu verwenden. Genannte Marken- und Warenzeichen unterliegen den Rechten der jeweiligen Eigentümer.",
-  "Sofern innerhalb des Angebots persönliche oder geschäftliche Daten eingegeben werden, erfolgt dies freiwillig. Dienste können soweit möglich auch anonym oder unter Pseudonym genutzt werden.",
-  "Dieser Haftungsausschluss ist Teil des Internetangebotes. Sollten einzelne Formulierungen der geltenden Rechtslage nicht entsprechen, bleiben die übrigen Teile gültig.",
+  "Die SAFE Lounge GmbH übernimmt keine Gewähr für Aktualität, Vollständigkeit oder Qualität der bereitgestellten Inhalte. Änderungen am Angebot bleiben vorbehalten.",
+  "Für direkte oder indirekte Verweise auf externe Websites haftet die SAFE Lounge nur, sofern sie Kenntnis von rechtswidrigen Inhalten erlangt und deren Nutzung technisch zumutbar verhindert.",
+  "Wir achten auf Urheber- und Kennzeichenrechte und kennzeichnen Marken Dritter. Eigene Inhalte dürfen nur nach schriftlicher Freigabe genutzt werden.",
+  "Die Eingabe personenbezogener Daten erfolgt freiwillig. Einige Services stehen anonymisiert oder pseudonymisiert zur Verfügung.",
+  "Sollten Passagen des Haftungsausschlusses der Rechtslage nicht entsprechen, bleiben übrige Bestimmungen hiervon unberührt.",
 ];
 
 const liabilityClausesEN = [
-  "Mutter Habenicht reserves the right not to be responsible for the topicality, correctness, completeness or quality of the information provided.",
-  "Mutter Habenicht is not responsible for any content linked or referred to from this site unless in full knowledge of illegal content.",
-  "Any duplication or use of material created by Mutter Habenicht requires prior written consent.",
-  "The submission of personal or business data is voluntary.",
-  "If sections of this disclaimer are not legal or correct, the remaining parts remain unaffected.",
+  "SAFE Lounge GmbH does not guarantee the topicality, completeness or quality of provided information and reserves the right to adapt content without notice.",
+  "We are not liable for third-party content linked on this site unless we gain knowledge of unlawful material and technically prevent its use.",
+  "Any duplication of SAFE Lounge media requires prior written approval.",
+  "Submission of personal data is voluntary; selected services may be used anonymously or under pseudonyms.",
+  "If individual provisions of this disclaimer are ineffective, the remaining sections remain unaffected.",
 ];
 
 const priceNotes = [
-  "Alle Preise beziehen sich auf EURO (€) und sind Endpreise inklusive Bedienung und gesetzlicher Mehrwertsteuer.",
-  "Tageskarten, Sonderaktionen sowie Speisen und Getränke sind nur erhältlich, solange der Vorrat reicht.",
-  "Abweichungen zwischen der Internetpräsentation und dem Angebot vor Ort können nicht ausgeschlossen werden.",
-  "Ansprüche, die sich auf Informationen aus dem Internetangebot beziehen, bestehen nicht.",
+  "Alle Preise verstehen sich in EURO (€) inkl. Service & gesetzlicher MwSt. Änderungen vorbehalten.",
+  "Signature-Angebote, Events und Package-Deals sind limitiert und gelten, solange Slots verfügbar sind.",
+  "Digitale Darstellungen können von den tatsächlichen Lounge-Arrangements abweichen.",
+  "Es besteht kein Anspruch auf Leistungen, die ausschließlich online kommuniziert werden.",
 ];
 
 const ImpressumSection = () => {
@@ -96,7 +96,7 @@ const ImpressumSection = () => {
             Transparenz für unsere Gäste
           </h2>
           <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">
-            Die folgenden Angaben gelten für sämtliche Online-Präsenzen von Mutter Habenicht.
+            Die folgenden Angaben gelten für sämtliche Online-Präsenzen der SAFE Lounge GmbH.
             Wir nehmen Informationspflichten, Datenschutz sowie die Wahrung Ihrer Rechte sehr ernst.
           </p>
         </div>
@@ -141,11 +141,11 @@ const ImpressumSection = () => {
                 Wichtiger Hinweis
               </h4>
               <p className="text-sm text-foreground">
-                Reservierungen per E-Mail werden nicht bearbeitet. Bitte reservieren Sie ausschließlich telefonisch über die angegebene Rufnummer.
+                Event-, Booth- und VIP-Reservierungen erfolgen bevorzugt telefonisch oder über unser Concierge-Formular. Schriftliche Anfragen gelten erst nach Rückbestätigung.
               </p>
             </div>
 
-            <div className="rounded-xl border border-border bg-white/60 p-5 space-y-3">
+            <div className="glass-card-enhanced p-5 space-y-3">
               <div className="flex items-center gap-3 text-primary">
                 <Globe className="w-5 h-5" />
                 <h4 className="text-sm uppercase tracking-wide font-semibold">
@@ -192,9 +192,9 @@ const ImpressumSection = () => {
                   Verantwortlich für den Inhalt gemäß § 6 MDStV
                 </span>
               </div>
-              <p className="text-base text-foreground">Heike Mutz</p>
+              <p className="text-base text-foreground">SAFE Lounge GmbH</p>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                Unverlangt zugesandte Marketing-E-Mails oder Faxe werden abgelehnt. Bei wiederholten Verstößen behalten wir uns rechtliche Schritte vor.
+                Unverlangt zugesandte Marketing-Anfragen, Fax- oder E-Mail-Kampagnen werden ohne Antwort gelöscht. Bei wiederholten Verstößen behalten wir uns rechtliche Schritte vor.
               </p>
             </div>
           </div>
@@ -207,8 +207,7 @@ const ImpressumSection = () => {
               <h3 className="text-xl font-semibold text-primary">Rechtshinweis</h3>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              © Copyright 1996 - Mutter Habenicht, 38100 Braunschweig | Germany. Alle Rechte vorbehalten.
-              Reproduktionen, Vervielfältigungen oder Veröffentlichungen – auch auszugsweise – bedürfen der vorherigen schriftlichen Zustimmung.
+              © {new Date().getFullYear()} SAFE Lounge GmbH, Alle Rechte vorbehalten. Reproduktionen oder Veröffentlichungen – auch auszugsweise – bedürfen der schriftlichen Zustimmung.
             </p>
             <div className="rounded-lg bg-secondary/60 border border-secondary/60 p-5">
               <h4 className="text-sm uppercase tracking-wide text-muted-foreground font-semibold mb-3">
@@ -225,7 +224,7 @@ const ImpressumSection = () => {
               <div className="mt-4 flex gap-2 text-sm text-muted-foreground">
                 <Ban className="w-4 h-4 flex-shrink-0 mt-0.5" />
                 <p>
-                  Unverlangt zugesandte E-Mails oder Faxe zu Marketingzwecken werden als rechtswidrig betrachtet und rechtlich verfolgt.
+                  Bitte senden Sie uns keine unaufgeforderten Werbematerialien. Bei Missbrauch der Kontaktdaten behalten wir uns Abmahnungen vor.
                 </p>
               </div>
             </div>
@@ -237,7 +236,7 @@ const ImpressumSection = () => {
               <h3 className="text-xl font-semibold text-primary">Sicherheit & Datenschutz</h3>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Zur Sicherheit unserer Gäste und Mitarbeiter wird Mutter Habenicht videoüberwacht. Die Inhalte wurden sorgfältig geprüft, dennoch übernehmen wir keine Haftung für Schäden, die durch Vertrauen auf diese Angaben entstehen.
+              Zum Schutz von Gästen und Crew setzen wir in ausgewählten Zonen Videoüberwachung ein. Inhalte werden sorgfältig kuratiert; dennoch übernehmen wir keine Haftung für Schäden, die durch Vertrauen auf diese Angaben entstehen.
             </p>
             <div className="rounded-lg border border-primary/30 bg-primary/5 p-5">
               <h4 className="text-sm uppercase tracking-wide text-primary font-semibold mb-3">
@@ -258,7 +257,7 @@ const ImpressumSection = () => {
             <h3 className="text-xl font-semibold text-primary">Disclaimer (English)</h3>
           </div>
           <p className="text-sm text-muted-foreground leading-relaxed">
-            The following information applies to all domains associated with Mutter Habenicht. Please contact us promptly if you suspect any infringement of your rights so that we can resolve the issue directly.
+            The following information applies to all domains operated by SAFE Lounge GmbH. Please reach out directly if you suspect any infringement so we can resolve the matter promptly.
           </p>
           <ol className="list-decimal pl-5 space-y-2 text-sm text-foreground leading-relaxed">
             {liabilityClausesEN.map((clause) => (

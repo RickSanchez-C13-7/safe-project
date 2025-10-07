@@ -5,38 +5,38 @@ const TrustBadges = () => {
   const badges = [
     {
       icon: <Award className="w-8 h-8" />,
-      title: "Michelin Empfohlen",
-      description: "2023",
+      title: "Mixology Spotlight",
+      description: "Best Signature Bar 2024",
       color: "from-red-500 to-orange-500"
     },
     {
       icon: <Star className="w-8 h-8" />,
-      title: "5 Sterne",
-      description: "Google Bewertungen",
+      title: "5.0 Sterne",
+      description: "Google & Instagram",
       color: "from-amber-500 to-yellow-500"
     },
     {
       icon: <Trophy className="w-8 h-8" />,
-      title: "Best of Braunschweig",
-      description: "3 Jahre in Folge",
+      title: "Best of Nightlife",
+      description: "Braunschweig Awards",
       color: "from-primary to-accent"
     },
     {
       icon: <Shield className="w-8 h-8" />,
       title: "Hygiene Excellence",
-      description: "Zertifiziert",
+      description: "DIN ISO 2023",
       color: "from-green-500 to-emerald-500"
     },
     {
       icon: <Heart className="w-8 h-8" />,
-      title: "500+ Stammgäste",
-      description: "Seit 1985",
+      title: "1200+ Members",
+      description: "VIP Club Community",
       color: "from-pink-500 to-rose-500"
     },
     {
       icon: <ThumbsUp className="w-8 h-8" />,
       title: "100% Empfehlung",
-      description: "TripAdvisor",
+      description: "Concierge Partner",
       color: "from-blue-500 to-cyan-500"
     }
   ];
@@ -46,10 +46,10 @@ const TrustBadges = () => {
       <div className="container px-4 sm:px-6 lg:px-8 mx-auto">
         <div className="text-center mb-12">
           <h3 className="text-2xl sm:text-3xl font-display font-bold text-primary mb-2">
-            Auszeichnungen & Anerkennungen
+            SAFE Awards & Recognitions
           </h3>
           <p className="text-muted-foreground">
-            Qualität, die anerkannt wird
+            Kuratierte Qualität, der Szene und Presse vertrauen
           </p>
         </div>
 
@@ -85,12 +85,10 @@ const TrustBadges = () => {
         <div className="mt-12 text-center max-w-3xl mx-auto">
           <div className="glass-card-enhanced p-8">
             <p className="text-lg italic text-muted-foreground leading-relaxed">
-              "Mutter Habe Nicht steht seit über 40 Jahren für authentische deutsche Küche und 
-              herzliche Gastfreundschaft. Unser Engagement für Qualität und Tradition wird 
-              durch zahlreiche Auszeichnungen und vor allem durch unsere treuen Gäste bestätigt."
+              "SAFE Lounge kuratiert jede Nacht mit Liebe zum Detail – von Signature Shishas über Mixology Rituals bis hin zu immersiven Sounds. Unsere Awards sind Bestätigung, doch das wahre Prädikat vergeben unsere Stammgäste."
             </p>
             <p className="text-sm font-semibold text-primary mt-4">
-              - Die Familie hinter Mutter Habe Nicht
+              - SAFE Lounge Management
             </p>
           </div>
         </div>

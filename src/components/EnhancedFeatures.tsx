@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Award, Users, Leaf, ChefHat, Home, BookOpen } from 'lucide-react';
+import { Crown, Sparkles, GlassWater, Music4, ShieldCheck, Users2 } from 'lucide-react';
 
 interface FeatureCardProps {
   icon: React.ReactNode;
@@ -68,34 +68,34 @@ const FeatureCard = ({ icon, title, description, index }: FeatureCardProps) => {
 const EnhancedFeatures = () => {
   const features = [
     {
-      icon: <Award className="w-8 h-8" />,
-      title: "Authentische Rezepte",
-      description: "Traditionelle deutsche Gerichte, nach Originalrezepten zubereitet, die über Generationen weitergegeben wurden."
+      icon: <Crown className="w-8 h-8" />,
+      title: "VIP Bottle Service",
+      description: "Dedicated hosts, premium bottles on ice, and bespoke rituals for every celebration tier."
     },
     {
-      icon: <Users className="w-8 h-8" />,
-      title: "Familiäre Atmosphäre",
-      description: "Bei uns fühlt sich jeder willkommen. Genießen Sie herzliche Gastfreundschaft in gemütlicher Umgebung."
+      icon: <Sparkles className="w-8 h-8" />,
+      title: "Signature Shisha Lab",
+      description: "Curated tobacco pairings, natural charcoal, and seasonal infusions crafted by our shisha sommeliers."
     },
     {
-      icon: <Leaf className="w-8 h-8" />,
-      title: "Regionale Zutaten",
-      description: "Wir beziehen unsere Zutaten von lokalen Bauern und Lieferanten, um höchste Qualität zu garantieren."
+      icon: <GlassWater className="w-8 h-8" />,
+      title: "Mixology Collective",
+      description: "Champagne towers, molecular cocktails, and zero-proof elixirs designed to match every mood."
     },
     {
-      icon: <ChefHat className="w-8 h-8" />,
-      title: "Erfahrenes Team",
-      description: "Unser Koch-Team vereint jahrzehntelange Erfahrung mit Leidenschaft für die deutsche Küche."
+      icon: <Music4 className="w-8 h-8" />,
+      title: "Immersive Sound",
+      description: "Resident DJs, guest performers, and adaptive lighting translate music into atmosphere."
     },
     {
-      icon: <Home className="w-8 h-8" />,
-      title: "Gemütliches Ambiente",
-      description: "Traditionelle Holzmöbel, warmes Licht und liebevolle Details schaffen eine einladende Atmosphäre."
+      icon: <Users2 className="w-8 h-8" />,
+      title: "Private Lounges",
+      description: "Velvet-clad suites with personalized audio, bottle safes, and concierge service for intimate groups."
     },
     {
-      icon: <BookOpen className="w-8 h-8" />,
-      title: "Vegetarische Optionen",
-      description: "Auch für Vegetarier bieten wir eine Auswahl köstlicher deutscher Spezialitäten."
+      icon: <ShieldCheck className="w-8 h-8" />,
+      title: "Discreet Security",
+      description: "Entrance control and on-floor security ensure a relaxed, exclusive night from arrival to farewell."
     }
   ];
 
@@ -110,13 +110,13 @@ const EnhancedFeatures = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <div className="restaurant-chip mx-auto mb-4 opacity-0 fade-in-up">
-            <span>Was uns auszeichnet</span>
+            <span>Why nights stay SAFE</span>
           </div>
           <h2 className="text-4xl sm:text-5xl font-display font-bold mb-4 text-primary opacity-0 fade-in-up" style={{ animationDelay: '0.1s' }}>
-            Mehr als nur ein Restaurant
+            More than an evening out
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto opacity-0 fade-in-up" style={{ animationDelay: '0.2s' }}>
-            Entdecken Sie, was Mutter Habe Nicht zu einem besonderen Ort macht.
+            Immerse yourself in bespoke service, atmospheric design, and experiences engineered for late-night legends.
           </p>
         </div>
 
@@ -130,13 +130,13 @@ const EnhancedFeatures = () => {
         {/* Bottom CTA */}
         <div className="text-center mt-16 opacity-0 fade-in-up" style={{ animationDelay: '1s' }}>
           <p className="text-muted-foreground mb-6">
-            Überzeugen Sie sich selbst von unserem einzigartigen Angebot
+            Reserve ahead to unlock signature booths and host-level perks
           </p>
           <a
             href="#reservation"
             className="button-primary button-magnetic inline-flex items-center gap-2"
           >
-            Jetzt reservieren
+            Secure your night
           </a>
         </div>
       </div>

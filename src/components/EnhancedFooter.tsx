@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { MapPin, Phone, Mail, Clock, Facebook, Instagram, Twitter, Send, Heart } from 'lucide-react';
-import muhaLogo from '/muha.png';
+import { MapPin, Phone, Mail, Clock, Facebook, Instagram, Send, Heart } from 'lucide-react';
+import safeLogo from '/IMG_8641.jpg';
 import { toast } from 'sonner';
 
 const EnhancedFooter = () => {
@@ -15,15 +15,14 @@ const EnhancedFooter = () => {
   };
 
   const socialLinks = [
-    { icon: <Facebook className="w-5 h-5" />, href: '#', label: 'Facebook', color: 'hover:text-blue-500' },
-    { icon: <Instagram className="w-5 h-5" />, href: '#', label: 'Instagram', color: 'hover:text-pink-500' },
-    { icon: <Twitter className="w-5 h-5" />, href: '#', label: 'Twitter', color: 'hover:text-blue-400' },
+    { icon: <Instagram className="w-5 h-5" />, href: 'https://www.instagram.com/safe_lounge_bs', label: 'Instagram', color: 'hover:text-pink-500' },
+    { icon: <Facebook className="w-5 h-5" />, href: 'https://www.facebook.com/safeloungebraunschweig', label: 'Facebook', color: 'hover:text-blue-500' },
   ];
 
   const quickLinks = [
-    { label: 'Home', href: '#' },
-    { label: 'Menü', href: '#menu' },
-    { label: 'Über Uns', href: '#about' },
+    { label: 'Lounge', href: '#' },
+    { label: 'Signature-Menü', href: '#menu' },
+    { label: 'Erlebnis', href: '#about' },
     { label: 'Reservierung', href: '#reservation' },
     { label: 'Galerie', href: '#gallery' },
     { label: 'Kontakt', href: '#contact' },
@@ -37,14 +36,13 @@ const EnhancedFooter = () => {
           {/* About */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <img src={muhaLogo} alt="Mutter Habenicht Logo" className="h-12 w-auto drop-shadow-md" loading="lazy" />
+              <img src={safeLogo} alt="SAFE Lounge Logo" className="h-12 w-auto drop-shadow-md rounded" loading="lazy" />
               <h3 className="font-display font-bold text-xl text-primary">
-                Mutter Habenicht
+                SAFE Lounge Braunschweig
               </h3>
             </div>
             <p className="text-muted-foreground text-sm mb-6 leading-relaxed">
-              Authentische deutsche Küche mit Herz und Tradition seit 1985. 
-              Erleben Sie echte Gastfreundschaft in Braunschweig.
+              Die Adresse für luxuriöse Nächte in Braunschweig. Shisha, Drinks und Beats – kuratiert für unvergessliche Momente.
             </p>
             
             {/* Social Links */}
@@ -90,16 +88,20 @@ const EnhancedFooter = () => {
             </h3>
             <div className="space-y-2 text-sm">
               <div className="flex justify-between items-center p-2 rounded-lg hover:bg-white/50 transition-colors">
-                <span className="text-muted-foreground">Montag - Freitag</span>
-                <span className="font-semibold text-primary">11:00 - 22:00</span>
+                <span className="text-muted-foreground">Montag – Donnerstag</span>
+                <span className="font-semibold text-primary">16:00 - 02:00</span>
               </div>
               <div className="flex justify-between items-center p-2 rounded-lg hover:bg-white/50 transition-colors">
-                <span className="text-muted-foreground">Samstag - Sonntag</span>
-                <span className="font-semibold text-primary">12:00 - 23:00</span>
+                <span className="text-muted-foreground">Freitag & Samstag</span>
+                <span className="font-semibold text-primary">16:00 - 04:00</span>
+              </div>
+              <div className="flex justify-between items-center p-2 rounded-lg hover:bg-white/50 transition-colors">
+                <span className="text-muted-foreground">Sonntag</span>
+                <span className="font-semibold text-primary">18:00 - 01:00</span>
               </div>
               <div className="p-2 rounded-lg bg-accent/10 border border-accent/20 mt-3">
                 <p className="text-accent font-semibold text-xs">
-                  🍳 Küche bis 21:30 Uhr
+                  🔥 Küche & Shisha-Service bis 01:00 Uhr (Fr/Sa bis 02:30 Uhr)
                 </p>
               </div>
             </div>
@@ -114,27 +116,27 @@ const EnhancedFooter = () => {
             {/* Contact Info */}
             <div className="space-y-3 mb-6 text-sm">
               <a 
-                href="tel:+4989123456"
+                href="tel:+4953112837076"
                 className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors group"
               >
                 <Phone className="w-4 h-4 group-hover:scale-110 transition-transform" />
-                <span>+49 89 1234 5678</span>
+                <span>+49 531 128 370 76</span>
               </a>
               <a 
-                href="mailto:info@mutter-habe-nicht.de"
+                href="mailto:hello@safe-lounge.de"
                 className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors group"
               >
                 <Mail className="w-4 h-4 group-hover:scale-110 transition-transform" />
-                <span>info@mutter-habe-nicht.de</span>
+                <span>hello@safe-lounge.de</span>
               </a>
               <a 
-                href="https://maps.google.com"
+                href="https://maps.google.com/?q=Wendenstra%C3%9Fe+49-50,+38100+Braunschweig"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-start gap-2 text-muted-foreground hover:text-primary transition-colors group"
               >
                 <MapPin className="w-4 h-4 mt-0.5 group-hover:scale-110 transition-transform" />
-                <span>{/* TODO: Replace with actual Braunschweig address once confirmed */}Bahnhofstraße 42<br />80335 Braunschweig</span>
+                <span>Wendenstraße 49-50<br />38100 Braunschweig</span>
               </a>
             </div>
 
@@ -169,7 +171,7 @@ const EnhancedFooter = () => {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             {/* Copyright */}
             <p className="text-sm text-muted-foreground text-center md:text-left">
-              © {new Date().getFullYear()} Mutter Habe Nicht. Alle Rechte vorbehalten.
+              © {new Date().getFullYear()} SAFE Lounge Braunschweig. Alle Rechte vorbehalten.
             </p>
 
             {/* Made with love */}
